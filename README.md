@@ -4,10 +4,6 @@ By AverageCritter. Version 0.9.1.2. Licensed under MPL-2.0.
 
 Caches your skin on Mojang or Ely.by accounts and reuses it offline.
 
-## Build
-JDK 25, then `./gradlew build` (Windows: `gradlew.bat build`). The jar is in `build/libs/`.
-Or push this folder to a GitHub repository and download the jar from the Actions tab.
-
 ## Install
 Put the jar, Fabric API and Cloth Config in your `mods` folder (Fabric Loader 0.20.1 or newer).
 
