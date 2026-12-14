@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "id": "skinsatchel",
+  "version": "${version}",
+  "name": "SkinSatchel",
+  "description": "Keeps your Mojang or Ely.by skin and brings it back when you play offline.",
+  "license": "MPL-2.0",
+  "authors": [
+    "AverageCritter"
+  ],
+  "suggests": {
+    "modmenu": "*"
+  },
+  "icon": "assets/skinsatchel/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "io.github.skinsatchel.client.SkinSatchelClient"
+    ],
+    "modmenu": [
+      "io.github.skinsatchel.client.ModMenuEntry"
+    ]
+  },
+  "mixins": [
+    "skinsatchel.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*",
+    "cloth-config": "*"
+  }
+}
